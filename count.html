@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Count Clicked</title>
+    
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>Clicked</h1>
+      <h2 id="count">0</h2>
+      <button onclick="increaseValue()">Increase Value</button>
+      <button onclick="resetValue()">Reset</button>
+    </div>
+
+    <script>
+      let count = 0;
+      function increaseValue() {
+        count++; // หรือ count += 1;
+        document.getElementById("count").textContent = count;
+      }
+      function resetValue() {
+        count = 0;
+        document.getElementById("count").textContent = count;
+      }
+    </script>
+  </body>
+</html>
